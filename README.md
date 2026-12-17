@@ -2,7 +2,7 @@
 
 ---
 
-## 📊 Mise en œuvre d'une infrastructure cloud de supervision centralisée sous AWS : Déploiement de Zabbix conteneurisé pour le monitoring d'un parc hybride (Linux & Windows)
+##  Mise en œuvre d'une infrastructure cloud de supervision centralisée sous AWS : Déploiement de Zabbix conteneurisé pour le monitoring d'un parc hybride (Linux & Windows)
 
 ---
 
@@ -678,4 +678,4 @@ Ce projet a été une expérience formatrice qui a consolidé mes compétences e
 ---
 
 **Rédigé par :** Abdel-hamid Mahamat LOUKI  
-**Contact :** benlouki235@gmail.com  
+**Contact :** dirdaymi@proton.me
